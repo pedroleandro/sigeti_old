@@ -2,22 +2,27 @@
 
 require_once './vendor/autoload.php';
 
-use App\Models\People;
-use App\Models\User;
 use Dotenv\Dotenv;
+use CoffeeCode\Router\Router;
+
 
 try {
     $dotenv = Dotenv::createImmutable(__DIR__ . '/');
     $dotenv->load();
 
-    $users = (new User())
-        ->where("people_id", ">", 4)
-        ->orderBy("created_at", "DESC")
-        ->get();
+    $router = new Router("http://localhost:8080", "@");
+    $router->namespace('App\Controllers');
 
-    require __DIR__ . '/./app/Views/SigetiWeb/users.php';
+    $router->group(null);
+    $router->get('/', 'WebController@home');
 
-} catch (\Throwable $exception) {
+    $router->dispatch();
+
+    if ($router->error()) {
+        throw new Exception($router->error());
+    }
+
+} catch (Exception $exception) {
 
     if ($_ENV['APP_ENV'] === 'local') {
         echo "<h1>Erro na aplicação</h1>";
