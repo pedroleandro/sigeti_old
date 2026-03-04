@@ -41,7 +41,7 @@
 <!-- Main Content -->
 
 <main class="flex-fill">
-    <?php require $viewFile ?>
+    <?=$this->section('content') ?>
 </main>
 
 <!-- Footer-->

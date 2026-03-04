@@ -3,28 +3,14 @@
 namespace App\Core;
 
 use Exception;
+use League\Plates\Engine;
 
 class Controller
 {
-    protected string $viewPath = "";
-    protected string $layout = "";
+    protected ?Engine $view = null;
 
     public function __construct()
     {
-        $this->viewPath = __DIR__ . "/../Views/SigetiWeb/";
-        $this->layout = __DIR__ . "/../Views/SigetiWeb/app.php";
-    }
-
-    protected function render(string $view, array $data = []): void
-    {
-        $viewFile = $this->viewPath . $view . ".php";
-
-        if (!file_exists($viewFile)) {
-            throw new \RuntimeException("View {$view} não encontrada.");
-        }
-
-        extract($data);
-
-        require $this->layout;
+        $this->view = new Engine(__DIR__ . "/../Views/SigetiWeb", "php");
     }
 }

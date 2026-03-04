@@ -8,8 +8,8 @@ class WebController extends Controller
 {
     public function home()
     {
-        $this->render("home", [
-            "title" => "Home | SIGETI"
+        echo $this->view->render("home", [
+            "title" => "Home | SIGETI - Sistema de Chamados"
         ]);
     }
 }
