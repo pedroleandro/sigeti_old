@@ -26,7 +26,7 @@
                 <p class="text-white-75 mb-4">O sistema permite
                     registrar, acompanhar e gerenciar chamados com organização e transparência. Ideal para secretarias e
                     órgãos que buscam eficiência e modernização..</p>
-                <a class="btn btn-light btn-xl" href="#services">Acessar agora!</a>
+                <a class="btn btn-light btn-xl" href="#services">Veja nossos serviços!</a>
             </div>
         </div>
     </div>
@@ -77,9 +77,11 @@
     <div class="container-fluid p-0">
         <div class="row g-0">
             <div class="col-lg-4 col-sm-6">
-                <a class="portfolio-box" href="./../../../startbootstrap/assets/img/portfolio/fullsize/1.jpg"
+                <a class="portfolio-box"
+                   href="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/fullsize/1.jpg"
                    title="Project Name">
-                    <img class="img-fluid" src="./../../../startbootstrap/assets/img/portfolio/thumbnails/1.jpg"
+                    <img class="img-fluid"
+                         src="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/thumbnails/1.jpg"
                          alt="..."/>
                     <div class="portfolio-box-caption">
                         <div class="project-category text-white-50">Usuário</div>
@@ -88,9 +90,11 @@
                 </a>
             </div>
             <div class="col-lg-4 col-sm-6">
-                <a class="portfolio-box" href="./../../../startbootstrap/assets/img/portfolio/fullsize/2.jpg"
+                <a class="portfolio-box"
+                   href="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/fullsize/2.jpg"
                    title="Project Name">
-                    <img class="img-fluid" src="./../../../startbootstrap/assets/img/portfolio/thumbnails/2.jpg"
+                    <img class="img-fluid"
+                         src="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/thumbnails/2.jpg"
                          alt="..."/>
                     <div class="portfolio-box-caption">
                         <div class="project-category text-white-50">Atendimento</div>
@@ -99,9 +103,11 @@
                 </a>
             </div>
             <div class="col-lg-4 col-sm-6">
-                <a class="portfolio-box" href="./../../../startbootstrap/assets/img/portfolio/fullsize/3.jpg"
+                <a class="portfolio-box"
+                   href="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/fullsize/3.jpg"
                    title="Project Name">
-                    <img class="img-fluid" src="./../../../startbootstrap/assets/img/portfolio/thumbnails/3.jpg"
+                    <img class="img-fluid"
+                         src="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/thumbnails/3.jpg"
                          alt="..."/>
                     <div class="portfolio-box-caption">
                         <div class="project-category text-white-50">Gestão</div>
@@ -110,9 +116,11 @@
                 </a>
             </div>
             <div class="col-lg-4 col-sm-6">
-                <a class="portfolio-box" href="./../../../startbootstrap/assets/img/portfolio/fullsize/4.jpg"
+                <a class="portfolio-box"
+                   href="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/fullsize/4.jpg"
                    title="Project Name">
-                    <img class="img-fluid" src="./../../../startbootstrap/assets/img/portfolio/thumbnails/4.jpg"
+                    <img class="img-fluid"
+                         src="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/thumbnails/4.jpg"
                          alt="..."/>
                     <div class="portfolio-box-caption">
                         <div class="project-category text-white-50">Administração</div>
@@ -121,9 +129,11 @@
                 </a>
             </div>
             <div class="col-lg-4 col-sm-6">
-                <a class="portfolio-box" href="./../../../startbootstrap/assets/img/portfolio/fullsize/5.jpg"
+                <a class="portfolio-box"
+                   href="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/fullsize/5.jpg"
                    title="Project Name">
-                    <img class="img-fluid" src="./../../../startbootstrap/assets/img/portfolio/thumbnails/5.jpg"
+                    <img class="img-fluid"
+                         src="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/thumbnails/5.jpg"
                          alt="..."/>
                     <div class="portfolio-box-caption">
                         <div class="project-category text-white-50">Monitoramento</div>
@@ -132,9 +142,11 @@
                 </a>
             </div>
             <div class="col-lg-4 col-sm-6">
-                <a class="portfolio-box" href="./../../../startbootstrap/assets/img/portfolio/fullsize/6.jpg"
+                <a class="portfolio-box"
+                   href="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/fullsize/6.jpg"
                    title="Project Name">
-                    <img class="img-fluid" src="./../../../startbootstrap/assets/img/portfolio/thumbnails/6.jpg"
+                    <img class="img-fluid"
+                         src="http://localhost/senac/sigeti/startbootstrap/assets/img/portfolio/thumbnails/6.jpg"
                          alt="..."/>
                     <div class="portfolio-box-caption p-3">
                         <div class="project-category text-white-50">Category</div>
@@ -228,7 +240,7 @@
             <div class="col-lg-4 text-center mb-5 mb-lg-0">
                 <i class="bi-phone fs-2 mb-3 text-muted"></i>
                 <div>(00) 0000-0000</div>
-                <p>Coordenação de TI da Secretaria Municipal de Educação</p>
+                <p>Comercial da PLG Tecnologia</p>
             </div>
         </div>
     </div>

@@ -2,6 +2,7 @@
 
 namespace App\Core;
 
+use App\Controllers\WebController;
 use PDO;
 
 class Connection
@@ -9,40 +10,49 @@ class Connection
     private static ?PDO $instance = null;
 
     private const OPTIONS = [
-        PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_OBJ,
-        PDO::ATTR_EMULATE_PREPARES   => false,
-        PDO::ATTR_PERSISTENT         => false,
+        PDO::ATTR_EMULATE_PREPARES => false,
+        PDO::ATTR_PERSISTENT => false,
     ];
 
-    private function __construct() {}
-    private function __clone() {}
+    private function __construct()
+    {
+    }
+
+    private function __clone()
+    {
+    }
 
     public static function getInstance(): PDO
     {
-        if (self::$instance === null) {
+        try {
+            if (self::$instance === null) {
 
-            $host     = $_ENV['DB_HOST'];
-            $port     = $_ENV['DB_PORT'];
-            $database = $_ENV['DB_DATABASE'];
-            $charset  = $_ENV['DB_CHARSET'];
-            $username = $_ENV['DB_USERNAME'];
-            $password = $_ENV['DB_PASSWORD'];
+                $host = $_ENV['DB_HOST'];
+                $port = $_ENV['DB_PORT'];
+                $database = $_ENV['DB_DATABASE'];
+                $charset = $_ENV['DB_CHARSET'];
+                $username = $_ENV['DB_USERNAME'];
+                $password = $_ENV['DB_PASSWORD'];
 
-            $dsn = sprintf(
-                'mysql:host=%s;port=%s;dbname=%s;charset=%s',
-                $host,
-                $port,
-                $database,
-                $charset
-            );
+                $dsn = sprintf(
+                    'mysql:host=%s;port=%s;dbname=%s;charset=%s',
+                    $host,
+                    $port,
+                    $database,
+                    $charset
+                );
 
-            self::$instance = new PDO(
-                $dsn,
-                $username,
-                $password,
-                self::OPTIONS
-            );
+                self::$instance = new PDO(
+                    $dsn,
+                    $username,
+                    $password,
+                    self::OPTIONS
+                );
+            }
+        } catch (\PDOException $PDOException) {
+            throw new \Exception("Erro na conexão com o banco de dados", 500);
         }
 
         return self::$instance;
