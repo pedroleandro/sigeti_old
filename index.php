@@ -2,7 +2,6 @@
 
 require_once './vendor/autoload.php';
 
-use App\Core\Connection;
 use Dotenv\Dotenv;
 use CoffeeCode\Router\Router;
 
