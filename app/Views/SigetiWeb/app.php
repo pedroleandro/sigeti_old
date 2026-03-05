@@ -17,13 +17,13 @@
     <!-- SimpleLightbox plugin CSS-->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet"/>
     <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="./../../../startbootstrap/css/styles.css" rel="stylesheet"/>
+    <link href="/public/assets/css/styles.startbootstrap.css" rel="stylesheet"/>
 </head>
 <body id="page-top" class="d-flex flex-column min-vh-100">
 <!-- Navigation-->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-3" id="mainNav">
     <div class="container px-4 px-lg-5">
-        <a class="navbar-brand" href="http://localhost:8000">SIGETI</a>
+        <a class="navbar-brand" href="<?= url(); ?>">SIGETI</a>
         <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
                 aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
@@ -32,7 +32,7 @@
                 <li class="nav-item"><a class="nav-link" href="#about">Sobre</a></li>
                 <li class="nav-item"><a class="nav-link" href="#services">Serviços</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contact">Contato</a></li>
-                <li class="nav-item login"><a class="nav-link" href="#login">Entrar</a></li>
+                <li class="nav-item"><a class="nav-link" href="#login">Entrar</a></li>
             </ul>
         </div>
     </div>
@@ -55,7 +55,7 @@
 <!-- SimpleLightbox plugin JS-->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
 <!-- Core theme JS-->
-<script src="./../../../startbootstrap/js/scripts.js"></script>
+<script src="/public/assets/js/scripts.startbootstrap.js"></script>
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
 <!-- * *                               SB Forms JS                               * *-->
 <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
