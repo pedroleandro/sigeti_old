@@ -1,38 +1,66 @@
 <?php
 
-require_once './vendor/autoload.php';
+require_once __DIR__ . '/vendor/autoload.php';
 
 use Dotenv\Dotenv;
 use CoffeeCode\Router\Router;
+use App\Core\Session;
 
-try {
-    $dotenv = Dotenv::createImmutable(__DIR__ . '/');
-    $dotenv->load();
+/*
+|--------------------------------------------------------------------------
+| Start Session
+|--------------------------------------------------------------------------
+*/
 
-    $router = new Router($_ENV['APP_URL'], "@");
-    $router->namespace('App\Controllers');
+$session = new Session();
 
-    $router->group(null);
-    $router->get('/', 'WebController@home');
+/*
+|--------------------------------------------------------------------------
+| Load Environment
+|--------------------------------------------------------------------------
+*/
 
-    $router->get('/error/{errcode}', 'WebController@error');
+$dotenv = Dotenv::createImmutable(__DIR__);
+$dotenv->load();
 
-    $router->get('/entrar', 'WebController@login');
+/*
+|--------------------------------------------------------------------------
+| Router
+|--------------------------------------------------------------------------
+*/
 
-    $router->dispatch();
+$router = new Router($_ENV['APP_URL'], "@");
+$router->namespace('App\Controllers');
 
-    if ($router->error()) {
-        $router->redirect("/error/{$router->error()}");
-    }
+/*
+|--------------------------------------------------------------------------
+| Routes
+|--------------------------------------------------------------------------
+*/
 
-} catch (Exception $exception) {
+$router->group(null);
 
-    $code = $exception->getCode();
+$router->get('/', 'WebController@home');
 
-    if (!$code) {
-        $code = 500;
-    }
+$router->get('/login', 'AuthController@login');
+$router->post('/login', 'AuthController@authenticate');
 
-    $router->redirect("/error/{$code}");
+$router->get('/error/{errcode}', 'WebController@error');
 
+/*
+|--------------------------------------------------------------------------
+| Dispatch
+|--------------------------------------------------------------------------
+*/
+
+$router->dispatch();
+
+/*
+|--------------------------------------------------------------------------
+| Router Error
+|--------------------------------------------------------------------------
+*/
+
+if ($router->error()) {
+    $router->redirect("/error/{$router->error()}");
 }

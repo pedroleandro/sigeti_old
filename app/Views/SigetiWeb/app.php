@@ -32,7 +32,7 @@
                 <li class="nav-item"><a class="nav-link" href="<?= url('#about') ?>">Sobre</a></li>
                 <li class="nav-item"><a class="nav-link" href="<?= url('#services') ?>">Serviços</a></li>
                 <li class="nav-item"><a class="nav-link" href="<?= url('#contact') ?>">Contato</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= url('/entrar'); ?>">Entrar</a></li>
+                <li class="nav-item"><a class="nav-link" href="<?= url('/login'); ?>">Entrar</a></li>
             </ul>
         </div>
     </div>

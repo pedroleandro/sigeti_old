@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg, #0f4c81, #0a2a47);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+main {
+    width: 100%;
+    padding: 80px 20px 20px 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+.login {
+    background: #ffffff;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 50px 40px;
+
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.login-header {
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.logo {
+    width: 70px;
+    margin: 0 auto;
+}
+
+.logo img {
+    width: 100%;
+}
+
+/* nome do sistema */
+.login-header h1 {
+    font-size: 30px;
+    color: #0f4c81;
+    letter-spacing: 1px;
+}
+
+.login-header p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-size: 14px;
+    color: #374151;
+    font-weight: 500;
+}
+
+input {
+    padding: 15px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0f4c81;
+}
+
+.forgot-password {
+    font-size: 13px;
+    color: #0f4c81;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+button {
+    padding: 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #0f4c81;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0a2a47;
+}
+
+.alert {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.alert.error {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.alert.success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.alert.warning {
+    background-color: #fff3cd;
+    color: #664d03;
+}
+
+.alert.info {
+    background-color: #cff4fc;
+    color: #055160;
+}
