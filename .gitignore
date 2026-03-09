@@ -5,3 +5,4 @@ storage/
 composer.lock
 .env
 startbootstrap/
+startbootstrap-admin

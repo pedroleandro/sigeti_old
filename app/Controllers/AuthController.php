@@ -6,6 +6,11 @@ use App\Core\Controller;
 
 class AuthController extends Controller
 {
+    public function __construct()
+    {
+        parent::__construct("SigetiWeb");
+    }
+
     public function login()
     {
         echo $this->view->render("auth/login", [
@@ -35,7 +40,7 @@ class AuthController extends Controller
         }
 
         $_SESSION['user'] = $email;
-        redirect("/dashboard");
+        redirect("/admin/dashboard");
         exit;
     }
 }

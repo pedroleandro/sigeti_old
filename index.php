@@ -47,6 +47,18 @@ $router->post('/login', 'AuthController@authenticate');
 
 $router->get('/error/{errcode}', 'WebController@error');
 
+$router->group('/admin');
+$router->get('/dashboard', 'Admin\\DashboardController@index');
+
+$router->group(null);
+$router->group('/schools');
+$router->get('/', 'SchoolController@index', 'schools.index');
+$router->get('/create', 'SchoolController@create', 'schools.create');
+$router->post('/create', 'SchoolController@store', 'schools.store');
+
+$router->group('/professor');
+$router->get('/dashboard', 'Teacher\\DashboardController@index');
+
 /*
 |--------------------------------------------------------------------------
 | Dispatch

@@ -7,6 +7,11 @@ use App\Core\Controller;
 
 class WebController extends Controller
 {
+    public function __construct()
+    {
+        parent::__construct("SigetiWeb");
+    }
+
     public function home()
     {
         echo $this->view->render("home", [

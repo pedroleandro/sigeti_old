@@ -2,8 +2,8 @@
 
 namespace App\Core;
 
-use App\Controllers\WebController;
 use PDO;
+use PDOException;
 
 class Connection
 {
@@ -51,8 +51,8 @@ class Connection
                     self::OPTIONS
                 );
             }
-        } catch (\PDOException $PDOException) {
-            throw new \Exception("Erro na conexão com o banco de dados", 500);
+        } catch (PDOException $PDOException) {
+            throw new \RuntimeException("Erro na conexão com o banco de dados", 500);
         }
 
         return self::$instance;
