@@ -4,18 +4,14 @@
 
 <div class="container-fluid">
 
-    <!-- Page Heading -->
     <div class="d-sm-flex align-items-center justify-content-between mb-4">
         <h1 class="h3 mb-0 text-gray-800">Cadastrar Nova Escola</h1>
 
     </div>
 
     <div class="row justify-content-center">
-
         <div class="col-lg-12 col-md-8">
-
             <div class="card shadow my-5">
-
                 <div class="card-body p-5">
 
                     <div class="text-center">
@@ -46,10 +42,7 @@
                     </form>
 
                 </div>
-
             </div>
-
         </div>
-
     </div>
 </div>

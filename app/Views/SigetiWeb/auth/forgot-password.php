@@ -2,61 +2,67 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $title ?? null ?></title>
 
+    <link href="<?= url('/startbootstrap-admin/css/sb-admin-2.min.css') ?>" rel="stylesheet">
     <link rel="stylesheet" href="<?= url('/public/assets/css/login.css') ?>">
 </head>
-<body>
-<main>
 
-    <section class="login">
+<body class="bg-gradient-primary">
 
-        <header class="login-header">
+<div class="container">
 
-            <div class="logo">
-                <img src="<?= url('/public/assets/images/logo.png') ?>" alt="SIGETI">
+    <div class="row justify-content-center mt-5">
+        <div class="col-xl-5 col-lg-6 col-md-8">
+            <div class="card o-hidden border-0 shadow-lg">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+
+                        <img src="<?= url('/public/assets/images/logo.png') ?>" width="80">
+
+                        <h1 class="h4 text-gray-900 mt-3">SIGETI</h1>
+                        <p class="text-muted">Sistema de Gestão de Chamados</p>
+
+                    </div>
+
+                    <?= flash_message() ?>
+
+                    <form class="user" action="<?= url('/login') ?>" method="post">
+
+                        <?= csrf_input() ?>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control form-control-user"
+                                   name="email"
+                                   placeholder="seuemail@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <a class="" href="<?= url('/login') ?>">
+                                Lembrou a senha? Voltar para login
+                            </a>
+
+                            <br>
+
+                            <a class="" href="<?= url('/login/create') ?>">
+                                Não tem usuário? Solicitar cadastro.
+                            </a>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary btn-user btn-block">
+                            Enviar
+                        </button>
+
+                    </form>
+
+                </div>
             </div>
+        </div>
+    </div>
+</div>
 
-            <h1>SIGETI</h1>
-            <p>Sistema de Gestão de Chamados</p>
-
-        </header>
-
-        <?= flash_message() ?>
-
-        <form class="user" action="<?= url('/forgot-password') ?>" method="post">
-
-            <?= csrf_input() ?>
-
-            <div class="form-group">
-                <input
-                    type="email"
-                    class="form-control form-control-user"
-                    name="email"
-                    placeholder="Digite seu email"
-                    required
-                >
-            </div>
-
-            <div class="form-group">
-
-                <a class="forgot-password" href="<?= url('/login')?>">
-                    Lembrei a senha! Fazer Login!
-                </a>
-            </div>
-
-            <button class="btn btn-primary btn-user btn-block" type="submit">
-                Enviar
-            </button>
-
-        </form>
-
-    </section>
-
-</main>
 </body>
 </html>
-
