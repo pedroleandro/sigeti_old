@@ -27,15 +27,14 @@
 
         <?= flash_message() ?>
 
-        <form action="<?= url('/login') ?>" method="post">
+        <form class="user" action="<?= url('/login') ?>" method="post">
 
             <?= csrf_input() ?>
 
             <div class="form-group">
-                <label for="email">Email</label>
                 <input
                         type="email"
-                        id="email"
+                        class="form-control form-control-user"
                         name="email"
                         placeholder="Digite seu email"
                         required
@@ -43,23 +42,26 @@
             </div>
 
             <div class="form-group">
-                <label for="password">Senha</label>
                 <input
                         type="password"
-                        id="password"
+                        class="form-control form-control-user"
                         name="password"
-                        placeholder="Digite sua senha"
+                        placeholder="Senha"
                         required
                 >
 
-                <a class="forgot-password" href="/forgot-password">
+                <a class="forgot-password" href="<?= url('/forgot-password') ?>">
                     Esqueceu sua senha?
+                </a>
+
+                <a class="forgot-password" href="<?= url('/login/create') ?>">
+                    Ainda não tem cadastro? Cadastre-se!
                 </a>
             </div>
 
-            <div class="form-actions">
-                <button type="submit">Entrar</button>
-            </div>
+            <button class="btn btn-primary btn-user btn-block" type="submit">
+                Entrar
+            </button>
 
         </form>
 

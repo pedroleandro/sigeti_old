@@ -32,7 +32,7 @@
     <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
 
         <!-- Sidebar - Brand -->
-        <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+        <a class="sidebar-brand d-flex align-items-center justify-content-center" href="<?= url('/admin/dashboard') ?>">
             <div class="sidebar-brand-icon rotate-n-15">
                 <i class="fas fa-laugh-wink"></i>
             </div>
@@ -121,7 +121,7 @@
         </li>
 
         <li class="nav-item">
-            <a class="nav-link collapsed" href="<?= url('logout') ?>">
+            <a class="nav-link collapsed" href="<?= url() ?>">
                 <i class="fas fa-fw fa-cog"></i>
                 <span>Sair</span>
             </a>
@@ -248,7 +248,7 @@
             <div class="modal-body">Selecione "sair" para encerrar sua sessão atual e volte sistema mais tarde!</div>
             <div class="modal-footer">
                 <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancelar</button>
-                <a class="btn btn-primary" href="">Sair</a>
+                <a class="btn btn-primary" href="<?= url() ?>">Sair</a>
             </div>
         </div>
     </div>

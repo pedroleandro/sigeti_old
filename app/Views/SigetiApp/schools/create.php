@@ -40,7 +40,7 @@
                         </div>
 
                         <button type="submit" class="btn btn-primary btn-user btn-block">
-                            Salvar Escola
+                            Salvar
                         </button>
 
                     </form>

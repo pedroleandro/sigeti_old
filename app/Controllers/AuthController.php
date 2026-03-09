@@ -43,4 +43,23 @@ class AuthController extends Controller
         redirect("/admin/dashboard");
         exit;
     }
+
+    public function createLogin()
+    {
+        echo $this->view->render("auth/create", [
+            "title" => "Solicitar Usuário | SIGETI - Sistema de Chamados"
+        ]);
+    }
+
+    public function storeLogin()
+    {
+
+    }
+
+    public function forgotPassword()
+    {
+        echo $this->view->render("auth/forgot-password", [
+            "title" => "Esqueci a senha | SIGETI - Sistema de Chamados"
+        ]);
+    }
 }
