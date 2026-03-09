@@ -77,7 +77,7 @@
 
                         <button type="submit"
                                 class="btn btn-primary btn-user btn-block">
-                            Entrar
+                            Solicitar Cadastro
                         </button>
 
                     </form>

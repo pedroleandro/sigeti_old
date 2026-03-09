@@ -64,6 +64,8 @@ $router->get('/dashboard', 'Admin\\DashboardController@index');
 $router->group(null);
 $router->group('/teacher');
 $router->get('/dashboard', 'Teacher\\DashboardController@index');
+$router->get('/tickets/create', 'Teacher\\TicketController@create');
+$router->post('/tickets/create', 'Teacher\\TicketController@store');
 
 $router->group(null);
 $router->group('/schools');

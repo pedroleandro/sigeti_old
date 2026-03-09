@@ -4,9 +4,8 @@
 
 <div class="container-fluid">
 
-    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+    <div class="d-sm-flex align-items-center justify-content-between">
         <h1 class="h3 mb-0 text-gray-800">Cadastrar Nova Escola</h1>
-
     </div>
 
     <div class="row justify-content-center">
@@ -21,22 +20,25 @@
                     <form method="post">
 
                         <div class="form-group">
+                            <label for="name">Nome da Escola</label>
                             <input type="text" class="form-control form-control-user"
-                                   placeholder="U.I.M. Raimundo Nunes da Silva">
+                                   placeholder="U.I.M. Raimundo Nunes da Silva" id="name" name="name">
                         </div>
 
                         <div class="form-group">
+                            <label for="address">Endereço Completo</label>
                             <input type="text" class="form-control form-control-user"
-                                   placeholder="Rua Nome da Rua, nº 999, Bairro Mutirão">
+                                   placeholder="Rua Nome da Rua, nº 999, Bairro Mutirão" id="address" name="address">
                         </div>
 
                         <div class="form-group">
+                            <label for="code">Código</label>
                             <input type="text" class="form-control form-control-user"
-                                   placeholder="Código da Escola">
+                                   placeholder="Código da Escola" id="code" name="code">
                         </div>
 
                         <button type="submit" class="btn btn-primary btn-user btn-block">
-                            Salvar
+                            Cadastrar
                         </button>
 
                     </form>

@@ -121,8 +121,8 @@
         </li>
 
         <li class="nav-item">
-            <a class="nav-link collapsed" href="<?= url() ?>">
-                <i class="fas fa-fw fa-cog"></i>
+            <a class="nav-link" href="#" data-toggle="modal" data-target="#logoutModal">
+                <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
                 <span>Sair</span>
             </a>
         </li>
@@ -193,7 +193,7 @@
                             <div class="dropdown-divider"></div>
                             <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
                                 <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
-                                Logout
+                                Sair
                             </a>
                         </div>
                     </li>

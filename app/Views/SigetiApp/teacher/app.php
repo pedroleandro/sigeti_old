@@ -65,15 +65,15 @@
             </a>
             <div id="tickets" class="collapse" aria-labelledby="tickets" data-parent="#accordionSidebar">
                 <div class="bg-white py-2 collapse-inner rounded">
-                    <a class="collapse-item" href="<?= url('') ?>">Novo</a>
-                    <a class="collapse-item" href="<?= url('') ?>">Meus Chamados</a>
+                    <a class="collapse-item" href="<?= url('/teacher/tickets/create') ?>">Novo</a>
+                    <a class="collapse-item" href="<?= url('/teacher/tickets/index') ?>">Meus Chamados</a>
                 </div>
             </div>
         </li>
 
         <li class="nav-item">
-            <a class="nav-link collapsed" href="<?= url('') ?>">
-                <i class="fas fa-fw fa-cog"></i>
+            <a class="nav-link" href="#" data-toggle="modal" data-target="#logoutModal">
+                <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
                 <span>Sair</span>
             </a>
         </li>
@@ -144,7 +144,7 @@
                             <div class="dropdown-divider"></div>
                             <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
                                 <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
-                                Logout
+                                Sair
                             </a>
                         </div>
                     </li>
