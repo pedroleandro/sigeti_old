@@ -29,7 +29,7 @@ $dotenv->load();
 |--------------------------------------------------------------------------
 */
 
-$router = new Router($_ENV['APP_URL'], "@");
+$router = new Router(APP_URL, "@");
 $router->namespace('App\Controllers');
 
 /*

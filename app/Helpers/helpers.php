@@ -2,7 +2,7 @@
 
 function url(string $path = null): string
 {
-    $base = $_ENV['APP_URL'];
+    $base = APP_URL;
 
     if ($path) {
         return $base . '/' . ltrim($path, '/');
